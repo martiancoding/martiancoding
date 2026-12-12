@@ -3,27 +3,29 @@
 <table>
 <tr>
 <td width="50%" valign="top">
+<img src="assets/bar-story.svg" width="100%" alt="story.md">
 
-### // STORY
+<h3><img src="assets/h-story.svg" alt="//STORY"></h3>
 
 I started out of curiosity and stayed for the problems nobody asked me to solve.
 Almost everything I know, I taught myself. If I don't know something yet, I learn it. No problem.
 
-### // LIKES
+<h3><img src="assets/h-likes.svg" alt="//LIKES"></h3>
 
 fog and cold
 
 </td>
 <td width="50%" valign="top">
+<img src="assets/bar-goals.svg" width="100%" alt="goals.md">
 
-### // GOALS
+<h3><img src="assets/h-goals.svg" alt="//GOALS"></h3>
 
 - Build projects that real people use.
 - Publish my first open-source project.
 
-### // STACK
+<h3><img src="assets/h-stack.svg" alt="//STACK"></h3>
 
-`Python` `C` `Java` `SQL` `Flask` `YOLO` `Power BI` `Figma` `Git`
+<p><img src="assets/stack.svg" width="100%" alt="Python, C, Java, SQL, Flask, YOLO, Power BI, Figma, Git"></p>
 
 </td>
 </tr>
@@ -31,11 +33,12 @@ fog and cold
 
 <br>
 
-### // PROJECTS
+<h3><img src="assets/h-projects.svg" alt="//PROJECTS"></h3>
 
 <table>
 <tr>
 <td width="33%" valign="top">
+<img src="assets/bar-p1.svg" width="100%" alt="01_crime-risk-mapping">
 
 <!-- captura: <img src="assets/proyecto-01.png" alt="Crime Risk Mapping"> -->
 
@@ -48,6 +51,7 @@ Turns news into a risk map by area: 3,335 articles analyzed and 1,007 events pla
 
 </td>
 <td width="33%" valign="top">
+<img src="assets/bar-p2.svg" width="100%" alt="02_ppe-detection">
 
 <!-- captura: <img src="assets/proyecto-02.png" alt="Computer Vision for Protective Equipment"> -->
 
@@ -60,6 +64,9 @@ Detects helmets and vests on construction sites and identifies each worker with 
 
 </td>
 <td width="33%" valign="top">
+<img src="assets/bar-p3.svg" width="100%" alt="03_loading">
+
+Coming soon.
 
 <!-- PROYECTO 03: copia una celda <td>...</td> completa aquí -->
 
@@ -70,7 +77,7 @@ Detects helmets and vests on construction sites and identifies each worker with 
 
 <br>
 
-### // STATS
+<h3><img src="assets/h-stats.svg" alt="//STATS"></h3>
 
 <p>
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=martiancoding&show_icons=true&bg_color=000000&border_color=ffffff&title_color=ffffff&text_color=bdbdbd&icon_color=ffffff" alt="GitHub stats">
