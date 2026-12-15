@@ -55,7 +55,7 @@ Turns news into a risk map by area: 3,335 articles analyzed and 1,007 events pla
 
 <!-- captura: <img src="assets/proyecto-02.png" alt="Computer Vision for Protective Equipment"> -->
 
-**02 · Computer Vision for Protective Equipment**
+**[02 · Computer Vision for Protective Equipment](https://github.com/martiancoding/Computer-Vision-for-Protective-Equipment)**
 *solo project*
 
 Detects helmets and vests on construction sites and identifies each worker with a QR code.
